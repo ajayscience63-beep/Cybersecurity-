@@ -1,147 +1,285 @@
-Cybersecurity Incident Response and Vulnerability Tracking System
-1. Project Description
-The Cybersecurity Incident Response and Vulnerability Tracking System is a full-stack web-based application developed to help organizations identify, manage, monitor, and resolve cybersecurity incidents and security vulnerabilities efficiently. In today's digital world, organizations depend on computer systems, networks, servers, databases, and applications to store and process important information. These digital assets may face various security threats, such as malware attacks, phishing attacks, unauthorized access, data breaches, and other security weaknesses.
+# 🛡️ Cybersecurity Incident Response and Vulnerability Tracking System
 
-Managing these security issues manually can be difficult, time-consuming, and less efficient. This project provides a centralized platform that simplifies the process of reporting security incidents, tracking vulnerabilities, assigning tasks to security analysts, and monitoring the progress of resolutions.
+## 📌 Project Overview
 
-The application provides an interactive dashboard that displays important security information through KPI cards, charts, and statistical reports. Administrators and security analysts can monitor incident severity, incident status, vulnerability levels, and affected IT assets from a single interface.
+The **Cybersecurity Incident Response and Vulnerability Tracking System** is a full-stack web-based application designed to manage cybersecurity incidents, identify security vulnerabilities, monitor IT assets, and track the resolution of security-related issues.
 
-The system is developed using modern web technologies. The frontend is built with React, TypeScript, and Tailwind CSS to provide a responsive and user-friendly interface. The backend is developed using Python and Django REST Framework, which handles business logic, API requests, data processing, authentication, and authorization. SQLite is used as the development database to store user details, assets, incidents, vulnerabilities, and related information.
+The system provides a centralized platform where administrators and security analysts can record incidents, assign tasks, investigate security threats, manage vulnerabilities, and monitor remediation progress through an interactive dashboard.
 
-The application uses JWT (JSON Web Token) authentication to provide secure user login and session management. It also implements Role-Based Access Control (RBAC), which provides different access permissions to Admin, Analyst, and Viewer users according to their responsibilities.
+It helps organizations improve their cybersecurity management by reducing manual work, maintaining accurate security records, improving incident tracking, and providing better visibility into potential security risks.
 
-By integrating incident management, vulnerability tracking, asset management, reporting, and audit logging into one application, the system helps organizations improve security monitoring, maintain better control over security issues, and manage the incident resolution process in an organized manner.
-2. Main Objectives
-- To develop a centralized cybersecurity incident management platform.
-- To identify and track different types of cybersecurity incidents.
-- To manage and monitor security vulnerabilities affecting IT assets.
-- To provide role-based access for different categories of users.
-- To simplify incident assignment and resolution workflows.
-- To maintain records of incident activities and status changes.
-- To monitor vulnerability remediation progress.
-- To provide dashboards and reports for better security analysis.
-- To reduce manual work and improve cybersecurity management efficiency.
-3. Major Features
-3.1 User Authentication and Authorization
-The application provides user registration and login functionality using JWT authentication. Protected routes ensure that only authenticated users can access the application. Access permissions are controlled according to user roles.
-3.2 Role-Based Access Control
-The system supports three types of users:
-User Role	Responsibilities
-Admin	Full access, user management, incident approval
-Analyst	Create and update incidents and vulnerabilities
-Viewer	Read-only access to dashboards and reports
-3.3 Interactive Dashboard
-freelancer.com
-The dashboard provides an overview of the organization's security status. It includes:
-- Total security incidents.
-- Incident severity statistics.
-- Incident status statistics.
-- Vulnerability severity analysis.
-- Top assets based on vulnerability count.
-- Visual charts for monitoring security information.
-3.4 Incident Management
-The incident management module allows users to create, view, update, assign, and track cybersecurity incidents.
+## 🎯 Objectives
 
-It supports different incident categories:
-- Malware attacks.
-- Phishing attacks.
-- Data breaches.
-- Unauthorized access.
-- Denial of Service (DoS).
-- Insider threats.
-- Other security incidents.
-Each incident can be assigned a severity level: Low, Medium, High, or Critical.
+- Identify and manage cybersecurity incidents.
+- Track and monitor security vulnerabilities.
+- Maintain and manage IT asset information.
+- Improve incident response and resolution processes.
+- Provide secure user authentication and role-based access.
+- Monitor incident severity and vulnerability levels.
+- Track vulnerability remediation progress.
+- Maintain records of security activities and changes.
+- Improve cybersecurity monitoring and management efficiency.
 
-The incident lifecycle includes Open, In Progress, Pending Approval, Resolved, and Closed statuses.
-3.5 Vulnerability Tracking
-The vulnerability management module helps organizations record and monitor security weaknesses in their IT infrastructure.
+## ✨ Key Features
 
-Its features include:
-- Creating and updating vulnerability records.
-- Recording CVE identification numbers.
-- Assigning severity levels.
-- Maintaining CVSS scores.
-- Assigning vulnerabilities to analysts.
-- Setting remediation plans and due dates.
-- Tracking remediation steps.
-- Monitoring remediation completion progress.
-3.6 Asset Management
-The asset management module maintains information about the organization's IT infrastructure.
+- **User Login and Registration:** JWT-based user authentication and protected application access.
+- **Role-Based Access Control:** Separate access permissions for Admin, Analyst, and Viewer users.
+- **Dashboard:** Display security statistics, incident summaries, vulnerability information, and graphical reports.
+- **Incident Management:** Create, view, update, assign, and monitor cybersecurity incidents.
+- **Vulnerability Tracking:** Record security weaknesses, CVE IDs, CVSS scores, severity levels, and remediation progress.
+- **Asset Management:** Maintain IT asset details, asset types, IP addresses, ownership, and criticality levels.
+- **Incident Comments:** Allow users to add comments and share incident-related updates.
+- **Audit Logs:** Maintain records of important activities and changes made to incidents.
+- **Search and Filtering:** Search, filter, sort, and organize incident, vulnerability, and asset records.
+- **Remediation Tracking:** Monitor vulnerability remediation steps and completion progress.
+- **Reports and Analytics:** Display security information through charts and statistical summaries.
+- **API Documentation:** Provide Swagger-based API documentation for backend endpoints.
 
-It supports different asset categories:
-- Servers.
-- Workstations.
-- Applications.
-- Network devices.
-- Databases.
-- Cloud resources.
-Users can manage asset details, IP addresses, ownership, locations, descriptions, and criticality levels. The system also displays linked incident and vulnerability counts.
-3.7 Incident Comments and Audit Logs
-The application supports communication through incident comments. Users can add comments to share information and updates about security incidents.
+## 🛠️ Technologies Used
 
-The audit log records important changes, including the field changed, previous value, new value, user responsible, and timestamp. This helps administrators monitor incident activities and maintain accountability.
-3.8 Reporting and Data Visualization
-The reporting module provides statistical information through dashboard summaries and graphical charts.
+| **Technology** | **Purpose** |
+| -------------- | ----------- |
+| React.js | Frontend Development |
+| TypeScript | Type-Safe Frontend Development |
+| Tailwind CSS | User Interface Styling |
+| Python | Backend Development |
+| Django | Backend Framework |
+| Django REST Framework | REST API Development |
+| SQLite | Database Management |
+| JWT | User Authentication |
+| Axios | API Communication |
+| Recharts | Charts and Data Visualization |
+| React Router | Frontend Navigation |
+| Lucide React | Icons and UI Elements |
+| Swagger | API Documentation |
+| Git | Version Control |
+| GitHub | Project Hosting |
+| VS Code | Development Environment |
 
-It includes:
-- Incidents by severity.
-- Incidents by status.
-- Vulnerabilities by severity.
-- Vulnerabilities by affected asset.
-These reports help administrators understand security conditions and identify areas that require attention.
-3.9 Search, Filtering and Pagination
-The application provides search, filtering, sorting, and pagination functionality to make it easier to find and manage large amounts of incident, vulnerability, and asset information.
-4. Technologies Used
-Technology	Purpose
-React.js	Frontend development
-TypeScript	Type-safe frontend programming
-Tailwind CSS	Responsive user interface
-Python	Backend programming
-Django	Backend framework
-Django REST Framework	REST API development
-SQLite	Database management
-JWT	Authentication
-Axios	API communication
-Recharts	Data visualization
-Swagger	API documentation
-5. System Workflow
-breezermm.com
-The system follows an organized workflow:
-1. User Registration: Users register and log in to the application.
-2. Authentication: The system verifies login credentials using JWT.
-3. Dashboard Access: Users view security information according to their roles.
-4. Incident Reporting: Security incidents are recorded with descriptions, categories, and severity levels.
-5. Incident Assignment: Administrators or authorized users assign incidents to security analysts.
-6. Investigation: Analysts investigate the reported incidents and update their status.
-7. Vulnerability Management: Security weaknesses are recorded and linked to affected IT assets.
-8. Remediation: Analysts follow remediation plans and update task completion.
-9. Approval and Resolution: Incidents requiring approval can be reviewed by administrators before closure.
-10. Monitoring and Reporting: The system maintains audit records and displays security statistics through reports.
-6. Advantages of the Project
-- Centralized management of cybersecurity incidents.
-- Easy tracking of security vulnerabilities.
-- Improved visibility of IT asset security.
-- Better coordination between administrators and analysts.
-- Reduced manual record-keeping.
-- Organized incident investigation and resolution.
-- Improved monitoring through dashboards and reports.
-- Better accountability through audit logs.
-- Easy access to security information through a web interface.
-7. Future Enhancements
-The project can be improved by introducing additional capabilities such as:
-- AI-based threat detection and classification.
-- Automated security incident analysis.
-- Email and SMS notifications.
+## ⚙️ Project Modules
+
+### 1. User Authentication
+
+Allows users to register, log in, and securely access the application. JWT authentication is used to manage access tokens and refresh tokens.
+
+### 2. Role-Based Access Control
+
+Provides different permissions based on user roles.
+
+- **Admin:** Manages users, has full access, and approves incidents.
+- **Analyst:** Creates and updates incidents and vulnerabilities.
+- **Viewer:** Accesses security information with read-only permissions.
+
+### 3. Dashboard
+
+Displays an overview of the organization's cybersecurity status through KPI cards, charts, and statistical information.
+
+It includes incident severity, incident status, vulnerability severity, and assets with the highest vulnerability counts.
+
+### 4. Incident Management
+
+Allows authorized users to create, view, update, assign, and track cybersecurity incidents.
+
+It supports incident categories, severity levels, descriptions, status updates, and incident investigation details.
+
+### 5. Vulnerability Management
+
+Helps users identify and manage security weaknesses affecting IT assets.
+
+It maintains vulnerability titles, CVE IDs, descriptions, severity levels, CVSS scores, due dates, and remediation progress.
+
+### 6. Asset Management
+
+Maintains information about IT infrastructure, including servers, workstations, applications, network devices, databases, and cloud resources.
+
+It also tracks asset criticality, IP addresses, ownership, locations, and associated incidents and vulnerabilities.
+
+### 7. Comments and Audit Logs
+
+Allows users to add comments to incidents and maintain records of important changes. Audit logs help track activities and provide accountability.
+
+### 8. Reports and Analytics
+
+Provides graphical reports and statistical summaries to help administrators understand incident trends, vulnerability severity, and asset-related security information.
+
+## 📂 Project Structure
+
+```text
+cybersec-tracker-fullstack/
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── api/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── pages/
+│   │   ├── types/
+│   │   ├── App.tsx
+│   │   ├── main.tsx
+│   │   └── index.css
+│   ├── index.html
+│   ├── package.json
+│   ├── tailwind.config.js
+│   └── vite.config.ts
+│
+├── backend/
+│   ├── accounts/
+│   ├── assets/
+│   ├── incidents/
+│   ├── vulnerabilities/
+│   ├── reports/
+│   ├── config/
+│   ├── manage.py
+│   ├── requirements.txt
+│   └── README.md
+│
+├── README.md
+└── .gitignore
+```
+
+## 🚀 Installation and Setup
+
+### Step 1: Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### Step 2: Navigate to the Project
+
+```bash
+cd cybersec-tracker-fullstack
+```
+
+### Step 3: Setup Frontend
+
+Open a terminal:
+
+```bash
+cd frontend
+npm install
+```
+
+Create a `.env` file using `.env.example` and configure the backend API URL if required.
+
+Start the frontend:
+
+```bash
+npm run dev
+```
+
+The frontend will run at:
+
+```text
+http://localhost:5173
+```
+
+### Step 4: Setup Backend
+
+Open another terminal:
+
+```bash
+cd backend
+```
+
+Create a Python virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate the environment in Windows PowerShell:
+
+```powershell
+venv\Scripts\Activate.ps1
+```
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 5: Configure the Database
+
+The project uses SQLite as its default database.
+
+Run the following commands:
+
+```bash
+python manage.py makemigrations accounts assets incidents vulnerabilities reports
+python manage.py migrate
+```
+
+Create an administrator account:
+
+```bash
+python manage.py createsuperuser
+```
+
+### Step 6: Run the Backend
+
+```bash
+python manage.py runserver
+```
+
+The backend API will run at:
+
+```text
+http://localhost:8000/api/
+```
+
+Swagger API documentation:
+
+```text
+http://localhost:8000/api/docs/
+```
+
+Django Admin:
+
+```text
+http://localhost:8000/admin/
+```
+
+## 📊 Expected Outcome
+
+The system provides a centralized and organized solution for cybersecurity incident handling and vulnerability tracking. It helps users monitor security incidents, manage IT assets, identify vulnerabilities, assign investigation tasks, and track remediation activities.
+
+The interactive dashboard and reporting features provide a clear overview of security conditions, helping organizations manage security-related information more efficiently.
+
+## 🔮 Future Enhancements
+
+- AI-based cybersecurity threat detection.
+- Automated vulnerability scanning.
 - Real-time security monitoring.
-- Integration with external vulnerability scanning tools.
-- Advanced report generation and PDF export.
+- Email and SMS notifications.
+- Integration with external security tools.
+- Advanced threat analysis and risk assessment.
+- Automated security report generation.
 - Cloud-based deployment.
-- Automated security risk assessment.
-These are proposed future improvements, not features currently implemented in the uploaded project.
-8. Conclusion
-The Cybersecurity Incident Response and Vulnerability Tracking System provides an organized and centralized solution for managing cybersecurity incidents, vulnerabilities, and IT assets. By combining a responsive frontend, REST API backend, secure authentication, role-based permissions, and reporting capabilities, the application simplifies important cybersecurity management activities.
+- Advanced analytics and visualization.
 
-The system helps organizations maintain incident records, assign responsibilities, monitor remediation activities, and review security performance through interactive dashboards. It also provides a foundation for future improvements such as AI-based threat analysis, automated notifications, and real-time security monitoring.
+## 👨‍💻 Project Information
 
-Overall, this project demonstrates how modern full-stack web development technologies can be used to build a practical cybersecurity management application that supports efficient incident handling and vulnerability tracking.
-My recommendation: Use this expanded description in your GitHub README.md. It explains your actual project modules, technical architecture, workflow, advantages, and future enhancements without claiming that unfinished features are already implemented.
+**Project Title:** Cybersecurity Incident Response and Vulnerability Tracking System
+
+**Project Type:** Academic Project
+
+**Department:** B.Sc. Computer Science with AI & Data Science
+
+**College:** Rathinam College of Arts and Science
+
+## 📌 Conclusion
+
+The Cybersecurity Incident Response and Vulnerability Tracking System provides an efficient web-based solution for managing cybersecurity incidents, tracking vulnerabilities, and monitoring IT assets.
+
+By combining modern frontend technologies, a Django REST API backend, JWT authentication, role-based access control, and interactive reporting features, the system simplifies cybersecurity management and improves the organization of security-related activities.
+
+It helps administrators and security analysts maintain accurate records, monitor security risks, manage incident resolution, and track vulnerability remediation through a centralized platform.
+
+Overall, this project demonstrates how full-stack web development technologies can be used to develop a practical cybersecurity management solution.
+
+---
+
+⭐ **If you find this project useful, feel free to explore the repository!**
